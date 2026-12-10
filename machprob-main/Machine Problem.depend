@@ -1,0 +1,270 @@
+# depslib dependency file v1.0
+1795167075 source:c:\users\zarki\onedrive\desktop\machine problem\main.c
+	"raylib.h"
+	"menu.h"
+
+1795010312 c:\users\zarki\onedrive\desktop\machine problem\raylib\include\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
+1795071095 source:c:\users\zarki\onedrive\desktop\machine problem\menu.h
+
+1795167075 c:\users\zarki\onedrive\desktop\machine problem\menu.h
+
+1795169209 source:c:\users\zarki\onedrive\desktop\machine problem\menu.c
+	"raylib.h"
+	"menu.h"
+
+1795076900 source:c:\users\zarki\onedrive\desktop\machine problem\test.c
+	"raylib.h"
+	"test.h"
+
+1795075217 c:\users\zarki\onedrive\desktop\machine problem\test.h
+
+1795075217 source:c:\users\zarki\onedrive\desktop\machine problem\test.h
+
+1795167075 source:c:\users\zarki\onedrive\desktop\machine problem\game.c
+
+1796799273 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\main.c
+	"raylib.h"
+	"gamescreen.h"
+
+1795788610 c:\users\zarki\onedrive\desktop\machine problem\machine problem\menu.h
+	"gamescreen.h"
+
+1796194364 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\menu.c
+	"raylib.h"
+	"menu.h"
+
+1795171600 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\lane.h
+	"raylib.h"
+
+1796707001 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\lane.c
+	"raylib.h"
+	"lane.h"
+
+1796020609 c:\users\zarki\onedrive\desktop\machine problem\machine problem\lane.h
+	"raylib.h"
+
+1796799465 c:\users\zarki\onedrive\desktop\machine problem\machine problem\player.h
+	"raylib.h"
+	"lane.h"
+
+1796799640 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\player.c
+	"player.h"
+	"raylib.h"
+	"raymath.h"
+
+1796796349 c:\users\zarki\onedrive\desktop\machine problem\machine problem\obstacle.h
+	"raylib.h"
+	"lane.h"
+
+1796796349 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\obstacle.c
+	"obstacle.h"
+	"gameclock.h"
+
+1795833429 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\gamescreen.c
+	"raylib.h"
+	"gamescreen.h"
+	"menu.h"
+	"game.h"
+
+1795788516 c:\users\zarki\onedrive\desktop\machine problem\machine problem\gamescreen.h
+
+1796796682 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\game.c
+	"raylib.h"
+	"game.h"
+
+1796796349 c:\users\zarki\onedrive\desktop\machine problem\machine problem\game.h
+	"lane.h"
+	"player.h"
+	"obstacle.h"
+	"gameclock.h"
+
+1795790985 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\game.h
+	"lane.h"
+	"player.h"
+	"obstacle.h"
+
+1796799534 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\gameclock.c
+	"gameclock.h"
+	"obstacle.h"
+
+1796800148 c:\users\zarki\onedrive\desktop\machine problem\machine problem\gameclock.h
+	"raylib.h"
+	"obstacle.h"
+	"player.h"
+	"gamescreen.h"
+
+1796010886 source:c:\users\zarki\onedrive\desktop\machine problem\machine problem\textures.c
+
+1796295339 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\game.c
+	"raylib.h"
+	"game.h"
+
+1796274090 c:\users\acer\downloads\machprob-main (1)\machprob-main\game.h
+	"lane.h"
+	"player.h"
+	"obstacle.h"
+	"gameclock.h"
+
+1796274090 c:\users\acer\downloads\machprob-main (1)\machprob-main\lane.h
+	"raylib.h"
+
+1796274090 c:\users\acer\downloads\machprob-main (1)\machprob-main\player.h
+	"raylib.h"
+	"lane.h"
+
+1796294614 c:\users\acer\downloads\machprob-main (1)\machprob-main\obstacle.h
+	"raylib.h"
+	"lane.h"
+
+1796294662 c:\users\acer\downloads\machprob-main (1)\machprob-main\gameclock.h
+	"raylib.h"
+	"obstacle.h"
+
+1796295028 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\gameclock.c
+	"gameclock.h"
+	"obstacle.h"
+
+1796274090 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\gamescreen.c
+	"raylib.h"
+	"gamescreen.h"
+	"menu.h"
+	"game.h"
+
+1796274090 c:\users\acer\downloads\machprob-main (1)\machprob-main\gamescreen.h
+
+1796274090 c:\users\acer\downloads\machprob-main (1)\machprob-main\menu.h
+	"gamescreen.h"
+
+1796274090 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\lane.c
+	"raylib.h"
+	"lane.h"
+
+1796288638 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\main.c
+	"raylib.h"
+	"gamescreen.h"
+
+1796274090 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\menu.c
+	"raylib.h"
+	"menu.h"
+
+1796290433 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\obstacle.c
+	"obstacle.h"
+	"gameclock.h"
+
+1796274090 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\player.c
+	"player.h"
+	"raylib.h"
+	"raymath.h"
+
+1796274090 source:c:\users\acer\downloads\machprob-main (1)\machprob-main\textures.c
+
+1796862466 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\game.c
+	"raylib.h"
+	"game.h"
+	"gameclock.h"
+
+1796862077 c:\users\acer\downloads\machprob-main (4)\machprob-main\game.h
+	"raylib.h"
+	"lane.h"
+	"player.h"
+	"obstacle.h"
+	"gameclock.h"
+	"score.h"
+
+1796826343 c:\users\acer\downloads\machprob-main (4)\machprob-main\lane.h
+	"raylib.h"
+
+1796862076 c:\users\acer\downloads\machprob-main (4)\machprob-main\player.h
+	"raylib.h"
+	"lane.h"
+
+1796862076 c:\users\acer\downloads\machprob-main (4)\machprob-main\obstacle.h
+	"raylib.h"
+	"lane.h"
+
+1796826343 c:\users\acer\downloads\machprob-main (4)\machprob-main\gameclock.h
+	"raylib.h"
+	"obstacle.h"
+	"player.h"
+	"gamescreen.h"
+
+1796826343 c:\users\acer\downloads\machprob-main (4)\machprob-main\gamescreen.h
+
+1796826343 c:\users\acer\downloads\machprob-main (4)\machprob-main\score.h
+	"raylib.h"
+	"obstacle.h"
+
+1796862149 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\gameclock.c
+	"gameclock.h"
+	"obstacle.h"
+	"raylib.h"
+
+1796854585 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\gamescreen.c
+	"raylib.h"
+	"gamescreen.h"
+	"menu.h"
+	"game.h"
+
+1796863756 c:\users\acer\downloads\machprob-main (4)\machprob-main\menu.h
+	"gamescreen.h"
+
+1796859585 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\lane.c
+	"raylib.h"
+	"lane.h"
+
+1796862076 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\main.c
+	"raylib.h"
+	"gamescreen.h"
+	"game.h"
+	"gameclock.h"
+	"lane.h"
+	"obstacle.h"
+	"player.h"
+	"score.h"
+	"menu.h"
+
+1796863348 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\menu.c
+	"raylib.h"
+	"raymath.h"
+	"menu.h"
+	"Score.h"
+	<stdio.h>
+	<string.h>
+
+1796862466 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\obstacle.c
+	"obstacle.h"
+
+1796862515 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\player.c
+	"player.h"
+	"raylib.h"
+	"raymath.h"
+
+1796826343 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\textures.c
+
+1796829193 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\savefile.c
+	<stdio.h>
+	"score.h"
+
+1796827284 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\score.c
+	"score.h"
+	"obstacle.h"
+
+1796829193 source:c:\users\acer\downloads\machprob-main (4)\machprob-main\scorescreen.c
+	<stdio.h>
+
+1795180311 c:\raylib\raylib\src\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
+1795180311 c:\raylib\raylib\src\raymath.h
+	<math.h>
+	<nmmintrin.h>
+	<smmintrin.h>
+	<tmmintrin.h>
+	<pmmintrin.h>
+	<emmintrin.h>
+	<xmmintrin.h>
+
